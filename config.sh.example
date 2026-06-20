@@ -1,0 +1,16 @@
+# Copy to config.sh and edit. config.sh is gitignored.
+
+# Home Assistant base URL
+HA_URL="http://homeassistant.local:8123"
+
+# The assist_satellite entity to announce on
+HA_SATELLITE="assist_satellite.your_voice_satellite"
+
+# File holding a Home Assistant long-lived access token that can call
+# assist_satellite.announce on the satellite above
+HA_TOKEN_FILE="$HOME/.ha_announce_token"
+
+# Confirmation lines printed by reminder.sh (your agent speaks them).
+# {time} is replaced with the reminder time as HH:MM.
+CONFIRM_OK="Reminder set for {time}."
+CONFIRM_FAIL="I couldn't set the reminder. Try again?"
