@@ -19,8 +19,8 @@ cron job with `--no-deliver` that announces by itself via HA REST. One bridge
 ## Install
 
 ```bash
-git clone https://github.com/BBrylov/ha-voice-reminders.git
-cd ha-voice-reminders
+git clone https://github.com/BBrylov/openclaw-ha-voice-reminders.git
+cd openclaw-ha-voice-reminders
 cp config.sh.example config.sh   # then edit it
 ```
 
